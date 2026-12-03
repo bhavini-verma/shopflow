@@ -1,7 +1,5 @@
 # ShopFlow: E-Commerce REST API
 
-*Built while learning Spring Boot, with guidance from the Dailycodework "Dream Shop" course.*
-
 A backend e-commerce REST API built with **Java 17** and **Spring Boot 3**. It covers user accounts, a product catalogue with categories and images, shopping carts and order placement, secured with **Spring Security and stateless JWT authentication**.
 
 ## Features
